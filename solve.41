@@ -1,11 +1,11 @@
 REGs
-	00 = Function name (Alpha)
-	01..05 = Variable values (V1..V5)
-	06..10 = Variable names (ATOX value)
-	11 = Guess 1 / Previous value of Vi
-	12 = Guess 2 / Current value of f(V1..Vn)
-	13 = Previous value of f(V1..Vn)
-	14 = Scratch
+	R00 = Function name (Alpha)
+	R01..05 = Variable values (V1..V5)
+	R06..10 = Variable names (ATOX value)
+	R11 = Guess 1 / Previous value of Vi
+	R12 = Guess 2 / Current value of f(V1..Vn)
+	R13 = Previous value of f(V1..Vn)
+	R14 = Scratch
 EXAMPLE ("T=I*R" => "I*R-T=0")
 	001*LBL "LL"
 	002 "T I R"
